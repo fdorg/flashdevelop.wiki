@@ -4,6 +4,7 @@
 * Japanese community: [FlashDevelop.jp](http://www.flashdevelop.jp)
 * [Like us on Facebook](http://www.facebook.com/pages/FlashDevelop/234513319739)
 * [Follow us on Twitter](http://twitter.com/flashdevelop)
+* [[Contact the team|Contact Us]]
 
 ### Information
 
