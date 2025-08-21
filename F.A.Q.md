@@ -46,13 +46,13 @@ See, how to configure & troubleshoot tracing/debugging: [[AS3:Debugging]]
 
 An official copy of Flash is needed.  Export all controls you want to use into a SWC and reference the SWC. (Original [http://www.flashdevelop.org/community/viewtopic.php?f=13&t=4344 forum post])<br>
 Step-by-step:
-# Create an FLA in Flash
-# Drag all the components you need onto the stage
-# Go to the SWF publish settings and make sure that "Publish SWC" is checked
-# Publish
-# Make sure the SWC is inside the folder for your FlashDevelop project
-# In FlashDevelop right-click the SWC and select "Add As Library"
-# Create new components using the <code>button = new fl.controls.Button()</code> syntax, and don't forget to <code>addChild()</code>
+1. Create an FLA in Flash
+2. Drag all the components you need onto the stage
+3. Go to the SWF publish settings and make sure that "Publish SWC" is checked
+4. Publish
+5. Make sure the SWC is inside the folder for your FlashDevelop project
+6. In FlashDevelop right-click the SWC and select "Add As Library"
+7. Create new components using the <code>button = new fl.controls.Button()</code> syntax, and don't forget to <code>addChild()</code>
 
 ###  Is it possible to modify default key bindings?
 
