@@ -1,7 +1,7 @@
 ### Community
 
 * [[Support the project by donating|Support Us]]
-* Japanese community: [FlashDevelop.jp](http://www.flashdevelop.jp)
+* Japanese community: [FlashDevelop.jp Forbidden](http://www.flashdevelop.jp), [most recent archive FlashDevelop.jp website access](https://web.archive.org/web/20151017073309/http://flashdevelop.jp/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8)
 * [Like us on Facebook](http://www.facebook.com/pages/FlashDevelop/234513319739)
 * [Follow us on Twitter](http://twitter.com/flashdevelop)
 * [[Contact the team|Contact Us]]
