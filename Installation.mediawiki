@@ -9,6 +9,36 @@
 
 Grab the latest release from the [http://www.flashdevelop.org/community/viewforum.php?f=11 Releases] page and follow the installer instructions to install FlashDevelop and selected tools on you computer. After the installation, FlashDevelop automaticly configures the selected tools or you can manually configure the tools as described in the [[Configuration]] page. If you have problems, you can ask for help from the community forums.
 
+==== Detailled Installing ====
+'''To see Flash content on Windows 11, you need :'''
+
+# [[Adobe Flash Player|Adobe Flash player]] 32 standalone:
+
+*  Windows: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.exe
+
+* Macos: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.dmg
+
+2. A swf (in the bin directory of the project your working on). 
+
+'''To do Flash development, you need an IDE :'''
+
+# Download the last version of FlashDevelop (version 5.3.3 on exe): https://github.com/fdorg/flashdevelop/tree/development/Releases
+# Install it. (If error messages, install also the missing softwares)
+## Message 1 (Not resolvable): “You should install Flash Player (ActiveX for IE) before installing FlashDevelop.”
+## Only supported if you need a flash on a browser on windows 10.
+## Message 2 (mandatory): “You should install 32-bit [[Java Programming|Java]] Runtime (1.6 or later) before installing FlashDevelop.”
+## Install jre-8u441-windows-x64 if on Win11.
+## Catch latest version at : https://www.java.com/en/download/manual.jsp
+# Others softwares requierements:
+## Message 3 (mandatory): Download the latest '''Microsoft .NET Framework 3.5.'''
+# Open & Build a project with FlashDevelop :
+## Message 4 (mandatory): “This project doesn’t have a valid SDK defined. Please check the SDK tab in the project properties.”
+## I need “Apache Flex – SDK installer for Applications Developer” to find and install. https://flex.apache.org/installer.html
+## Message 5: “Unable to validate the downloaded version of adobe AIR. Please install the latest version of adobe AIR from http://www.adobe.com/go/getair, then retry installing this application.” I need Adobe Air Runtimes for windows. https://airsdk.harman.com
+## In FlashDevelop, go to Settings > SDK > Add > Location > C:/flex
+## If build successful, you win !
+## Check: Go to “Flash Player 32 standalone”, open “3DgameEngine.swf”(or whatever the project name is).
+# Play !
 ==== Clean install ====
 
 Clean install removes all traces of the program and reinstalls it. Here's how to do it:
