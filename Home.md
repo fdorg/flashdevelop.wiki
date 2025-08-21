@@ -1,5 +1,5 @@
 **LATEST RELEASE**: FlashDevelop 5.3.3 (EN/JP/DE/EU/KR/CN)
-[http://www.flashdevelop.org/community/viewtopic.php?f=11&t=13028 Release notes and download]
+(https://github.com/fdorg/flashdevelop/tree/development/Releases) to download]
 
 **SOURCE CODE**:[https://github.com/fdorg/flashdevelop Fork us on Github]
 
