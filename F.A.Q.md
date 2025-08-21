@@ -29,13 +29,13 @@ Be sure you are compiling for release mode.  Debug mode adds code.  (Original [h
 
 ###  How can external SWC files be used with FlashDevelop? 
 
-# Put SWCs in the project, for instance under a \lib directory
-# In the Project panel, right-click the SWC file > "Add to Library"
-# The SWC's default linking mode is usually fine, but you can change it in the Project panel, right-click the SWC file > "Options"
+1.  Put SWCs in the project, for instance under a \lib directory
+2.  In the Project panel, right-click the SWC file > "Add to Library"
+3.  The SWC's default linking mode is usually fine, but you can change it in the Project panel, right-click the SWC file > "Options"
 
 Known issues:
-* When a SWC is output in the same directory as a FLA, this is an Adobe bug which creates potential instabilities. (Original [http://www.flashdevelop.org/community/viewtopic.php?f=9&t=4135&p=19091 forum post]).
-* If the SWC is located outside the project you'll have to add it manually in ''Project Properties > Compiler Options > SWC Libraries'' (or ''External Libraries'' or ''Included Libraries'', depending on the linking mode you need). Fill in either an absolute path, or a path relative to your project root.
+*  When a SWC is output in the same directory as a FLA, this is an Adobe bug which creates potential instabilities. (Original [http://www.flashdevelop.org/community/viewtopic.php?f=9&t=4135&p=19091 forum post]).
+*  If the SWC is located outside the project you'll have to add it manually in ''Project Properties > Compiler Options > SWC Libraries'' (or ''External Libraries'' or ''Included Libraries'', depending on the linking mode you need). Fill in either an absolute path, or a path relative to your project root.
 
 
 ###  How to trace/debug in AS3
