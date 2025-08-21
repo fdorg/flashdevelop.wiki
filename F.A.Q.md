@@ -17,10 +17,10 @@ Other operating systems (such as Linux, and OSX) are not officially supported, b
 ###  Does FD run in 64-bit systems? 
 
 Yes, but requires Java 1.6+ 32-bits to be installed.
-# You need to install [http://filehippo.com/download_jre_32/3868/ Java JRE 1.6 32-bit]
-# Add the following environment variable : <br><code>JAVA_HOME = C:/Program Files (x86)/Java/jre6/</code>
-# Add the following into your PATH variable : <br><code>C:/Program Files (x86)/Java/jre6/bin/;</code>
-# Restart your PC for the environment variables to get updated
+1.  You need to install [http://filehippo.com/download_jre_32/3868/ Java JRE 1.6 32-bit]
+2.  Add the following environment variable : <br><code>JAVA_HOME = C:/Program Files (x86)/Java/jre6/</code>
+3.  Add the following into your PATH variable : <br><code>C:/Program Files (x86)/Java/jre6/bin/;</code>
+4.  Restart your PC for the environment variables to get updated
 
 ###  Why does FD generate SWFs of a larger size than Adobe Flash Professional? 
 
