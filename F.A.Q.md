@@ -72,9 +72,9 @@ To change FlashDeveloper's UI itself, go to the menu "Tools > Program Settings >
 
 FlashDevelop supports a global directory for .SWC and .AS files; meaning any project created will look to the directory for matching classes/functions. (Original [http://flashdevelop.org/community/viewtopic.php?f=9&t=7788 forum post])<br>
 Step-by-step:
-# From menu: "Tools" > "Global Classpaths"
-# Add the path(s) you want accessible to every project opened up with FD
-# To always show the paths, change: "Tools" > "Program Settings" > "ProjectManager" > "Show Global Classpaths"
+1. From menu: "Tools" > "Global Classpaths"
+2. Add the path(s) you want accessible to every project opened up with FD
+3. To always show the paths, change: "Tools" > "Program Settings" > "ProjectManager" > "Show Global Classpaths"
 
 ###  How can pre-build or post-build commands be added to a project?
 
