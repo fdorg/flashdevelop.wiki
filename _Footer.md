@@ -1,0 +1,1 @@
+source: https://web.archive.org/web/20200505235700/https://www.flashdevelop.org/wikidocs/index.php?title=F.A.Q#Does_FD_run_in_64-bit_systems.3F
