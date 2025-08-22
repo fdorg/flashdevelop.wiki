@@ -5,7 +5,7 @@
 *	Select C# because FlashDevelop use it at 64.5%
 3.	Choose if you trust github.com
 4.	Download “master branch” on https://github.com/fdorg/flashdevelop
-*.      Unzip the solution.
+*       Unzip the solution.
 5.	Open “a project or a solution” FlashDevelop master Source Code in “Microsoft Visual Studio 2022” or later.
 *	Choose Flashdevelop.sln
 *	You need to download and install .NET Framework 4.0 or superior. (4.8 developer recommended)
