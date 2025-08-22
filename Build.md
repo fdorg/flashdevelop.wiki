@@ -11,11 +11,11 @@ a.	Choose Flashdevelop.sln
 b.	You need to download and install .NET Framework 4.0 or superior. (4.8 developer recommended)
 c.	Configure target framework.
 6.	Go in “Solution explorer”, search and right click “FlashDevelop”, select “Build” solution
-a.	Install missing dependencies if any. (.NET Framework 2, .NET Framework 3, .NET Framework 3.5)
-b.	Read error messages ; if any, and take corrective actions.
+*	Install missing dependencies if any. (.NET Framework 2, .NET Framework 3, .NET Framework 3.5)
+*	Read error messages ; if any, and take corrective actions.
 i.	If the program couldn’t process a file “*.resx” -> search it, find it and right click -> “Unblock” it.
 ii.	[CS0121](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-messages/overload-resolution#ambiguous-overloads) : “The call is ambiguous between the following methods or properties”
 7.	Test Build in FlashDevelop > Bin > Debug > FlashDevelop.exe on Microsoft Windows.
-a.	You should have a “FlashDevelop64.exe” available.
-b.	The app should launch.
-c.	Create or Import a ‘AS3 file’ or a ‘*.as3proj’
+*	You should have a “FlashDevelop64.exe” available.
+*	The app should launch.
+*	Create or Import a ‘AS3 file’ or a ‘*.as3proj’
