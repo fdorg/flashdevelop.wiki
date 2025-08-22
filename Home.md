@@ -23,6 +23,7 @@
 * [[Shortcuts]] : Default shortcuts
 * [[Projects]] : Guides, samples
 * [[QuickBuild]] : Standalone building
+* [[Build]] : Build FlashDevelop 5 
 * [[Extensions]] : Themes, plugins
 * [[Themes]] : UI & syntax themes
 * [[Macros]] : Usage, samples
