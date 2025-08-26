@@ -16,7 +16,7 @@ NOTE: Some translations are partly out of date.
 
 Contributor credits:
 
-See: https://github.com/fdorg/flashdevelop/g ... ntributors
+See: https://github.com/fdorg/flashdevelop/graphs/contributors
 
 Important:
 
