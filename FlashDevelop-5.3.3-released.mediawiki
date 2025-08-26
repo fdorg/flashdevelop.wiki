@@ -34,6 +34,4 @@ Download: (Build 1)
 *Download [https://github.com/fdorg/flashdevelop/tree/development/Releases FlashDevelop 5.3.3 Setup]
 *Download [https://github.com/fdorg/flashdevelop/tree/development/Releases FlashDevelop 5.3.3 Zip]
 
-*Install for Mac and Linux with CrossOver: https://www.codeweavers.com/compatibili ... p_id=13502
-
-*Mac/Linux native helper (Bridge v2): http://www.flashdevelop.org/wikidocs/in ... tle=Bridge
+*Install for Mac and Linux with CrossOver: https://www.codeweavers.com/compatibility/browse/name/?app_id=13502
