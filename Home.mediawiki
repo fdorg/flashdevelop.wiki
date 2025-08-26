@@ -19,7 +19,7 @@ FlashDevelop is more generally a '''great web developer IDE''' with integrated s
 
 FlashDevelop 5.3.3 (EN/JP/DE/EU/KR/CN)
 
-[http://www.flashdevelop.org/community/viewtopic.php?f=11&t=13028 Release notes and download]
+[https://github.com/fdorg/flashdevelop/wiki/FlashDevelop-5.3.3-released Release notes and download]
 
 '''SOURCE CODE:''' 
 
