@@ -1,0 +1,41 @@
+This fixes some issues found after the previous release, enjoy. Thanks again to all contributors and supporters!
+
+HaxeDevelop is a custom distribution of FlashDevelop for Haxe devs. Read more at: https://haxedevelop.org.
+
+Note to customizers:
+
+* FD5 is compatible with FD4 but we highly suggest doing a clean install when coming from FD4.
+* You should only use syntax themes made for FD 4.3+
+
+Features, fixes and improvements: (changes)
+
+- Fixed random CodeRefactor crashes
+- HaxeDevelop urls and config updates
+
+NOTE: Some translations are partly out of date.
+
+Contributor credits:
+
+See: https://github.com/fdorg/flashdevelop/g ... ntributors
+
+Important:
+
+* Microsoft .NET 4.0 runtime is now required
+* You can install SDK's and other related software from the AppMan (Tools -> Install Software...)
+* Java 1.6+ 32-bits is required for the Flex compiler and the Debugger for ActionScript 3 development.
+* SourceControl plugin depends on TortoiseSVN and TortoiseGit.
+
+:!: If you think the program is good, please donate some money for this project. :!:
+
+Image
+
+Download: (Build 1)
+
+Download FlashDevelop 5.3.3 Setup
+Download FlashDevelop 5.3.3 Zip
+
+Install for Mac and Linux with CrossOver:
+https://www.codeweavers.com/compatibili ... p_id=13502
+
+Mac/Linux native helper (Bridge v2):
+http://www.flashdevelop.org/wikidocs/in ... tle=Bridge
