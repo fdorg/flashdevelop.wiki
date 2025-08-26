@@ -31,8 +31,8 @@ Image
 
 Download: (Build 1)
 
-Download FlashDevelop 5.3.3 Setup
-Download FlashDevelop 5.3.3 Zip
+Download [https://github.com/fdorg/flashdevelop/blob/development/Releases/FlashDevelop-5.3.3.exe FlashDevelop 5.3.3 Setup]
+Download [https://github.com/fdorg/flashdevelop/blob/development/Releases/FlashDevelop-5.3.3.zip FlashDevelop 5.3.3 Zip]
 
 Install for Mac and Linux with CrossOver:
 https://www.codeweavers.com/compatibili ... p_id=13502
