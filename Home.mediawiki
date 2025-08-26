@@ -1,0 +1,74 @@
+__NOTOC__
+{| style="width:100%;"
+|- 
+| style="vertical-align:top;" |
+
+'''FlashDevelop is a free and open source (MIT license) source code editor.'''
+
+FlashDevelop offers first class support for '''Flash ActionScript ([[ActionScript 2|AS2]] and [[ActionScript 3|AS3]]) and [[Haxe]] development''': great and fast code completion & code generation, projects compilation & debugging, plenty of project templates, SWF/SWC exploration, [http://www.flashdevelop.org/wikidocs/index.php?title=Features:Interface etc].
+
+FlashDevelop is more generally a '''great web developer IDE''' with integrated source-control support<br> (svn, git, mercurial), tasks/todo, snippets, XML/HTML/CSS completion and built-in zen-coding for HTML.
+
+'''[http://www.flashdevelop.org/community Join the community at FlashDevelop forums]'''
+
+| style="width:285px; vertical-align:top;" |
+
+<div style="background-color: #fff8c2; border: 1px solid #aaaaaa; padding: 10px; padding-left: 15px;">
+
+'''LATEST RELEASE:''' 
+
+FlashDevelop 5.3.3 (EN/JP/DE/EU/KR/CN)
+
+[http://www.flashdevelop.org/community/viewtopic.php?f=11&t=13028 Release notes and download]
+
+'''SOURCE CODE:''' 
+
+[https://github.com/fdorg/flashdevelop Fork us on Github]
+</div>
+
+|}
+
+== Requirements == 
+
+* Microsoft Windows .NET 4.0 application for XP, Vista, 7, 8 and 10
+* Mac OSX/Linux compatible using virtualization software or Wine/CrossOver
+* Native (Qt) Mac OSX/Linux helper is available to improve OS integration
+
+== Community ==
+
+* [[FlashDevelop:Site_support|Support the project by donating]]
+* Japanese community: [FlashDevelop.jp Forbidden](http://www.flashdevelop.jp), [most recent archive FlashDevelop.jp website access](https://web.archive.org/web/20151017073309/http://flashdevelop.jp/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8)
+* [http://www.facebook.com/pages/FlashDevelop/234513319739 Like us on Facebook]
+* [http://twitter.com/flashdevelop Follow us on Twitter]
+
+== Information ==
+
+* [[Features:Interface|Visual Feature Tour]]
+* [[Installation]] : Installing, upgrading
+* [[Command Line]] : FlashDevelop command line parameters
+* [[Configuration]] : Configuring, tweaking
+* [[Getting Started]] : New with FlashDevelop?
+* [[Languages]] : Supported languages
+* [[Arguments]] : Usage, processing
+* [[Shortcuts]] : Default shortcuts
+* [[Projects]] : Guides, samples
+* [[QuickBuild]] : Standalone building
+* [[Build]] : Build FlashDevelop 5 
+* [[Extensions]] : Themes, plugins
+* [[Themes]] : UI & syntax themes
+* [[Macros]] : Usage, samples
+* [[Scripting]] : Usage, samples
+* [[Bridge]] : Info, configuration
+* [[Java]] : Java info and help
+* [[F.A.Q]] : Common questions
+
+== General ==
+
+* [[3rd Party Howto's|Third party howto]]
+* [[3rd Party Plugins FD4|Third party plugins FD4]]
+* [[3rd Party Plugins|Third party plugins FD3]]
+* [[Successes|Projects made with FlashDevelop]]
+* [[Links|Related download links]]
+
+
+
