@@ -98,7 +98,7 @@ If you want to modify a snippet for a language other than ActionScript 3, go to 
 
 This is due to how Java registers its dependencies and how FlashDevelop resolves the path to Java. 
 
-See our Java page for more info: http://www.flashdevelop.org/wikidocs/index.php?title=Java
+See our Java page for more info: [[Java]]
 
 == How do I fix a crash that occurs when I load a specific project? ==
 
