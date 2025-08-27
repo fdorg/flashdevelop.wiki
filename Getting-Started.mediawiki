@@ -34,6 +34,6 @@ Take the time to explore FlashDevelop's main menu to know more about the applica
 == Development workflows tutorials ==
 
 Choose your language:
-* [[AS3|ActionScript 3]]
-* [[AS2|ActionScript 2]]
+* [[ActionScript 3]]
+* [[ActionScript 2]]
 * [[haxe|Haxe]]
