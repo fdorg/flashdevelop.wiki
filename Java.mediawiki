@@ -7,7 +7,9 @@ Java is required for AS3 compilation with Flex SDK, AIR SDK or Apache Flex SDK a
 You need to install 32-bit Java 1.6+ and add Java path to your PATH environment variable, JAVA_HOME environment variable or to bin/jvm.config or build.properties file in the SDK. Generally speaking the new AIR SDK with ASC 2.0 should work with any 32-bit Java and Flex SDK (Apache too) requires 1.6+ 32-bit Java with few errors that may need a workaround.
 
 == Path resolution == 
-	
+
+Go into ''Advanced System Settings''.
+
 FlashDevelop resolves Java binary (''java.exe'') location and arguments the following way:
 
 '''1.''' 
