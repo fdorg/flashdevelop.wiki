@@ -1,0 +1,39 @@
+== Support the project ==
+You can help us by donating for the project, contribute patches and features or just by spreading the word. See the [[FlashDevelop:Site_support|support page]] for more details.
+
+[https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=meychi%40gmail%2ecom&item_name=Support%20FlashDevelop%2eorg&item_number=2&no_shipping=1&cn=Comments&tax=0&currency_code=USD&bn=PP%2dDonationsBF&charset=UTF%2d8 https://www.paypal.com/en_US/i/btn/x-click-but04.gif] - [https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=meychi%40gmail%2ecom&item_name=Support%20FlashDevelop%2eorg&item_number=2&no_shipping=1&cn=Comments&tax=0&currency_code=USD&bn=PP%2dDonationsBF&charset=UTF%2d8 Donate with PayPal]
+
+== FlashDevelop configuration ==
+
+FlashDevelop supports multiple users on a machine (except if you install in "standalone mode"). This means user configuration is stored in user files.
+{| class="notebox" cellpadding="5"
+|User files location depends on your OS:
+* '''Windows XP''': C:\Document and Settings\<username>\Local Settings\Application Data\FlashDevelop
+* '''Windows Vista / 7 / 8''': C:\Users\<username>\AppData\Local\FlashDevelop
+|}
+
+If you have a configuration problem you can safely remove these user files to restart with a fresh setup. See the [[Configuration]] page for more details.
+
+== Productivity shortcuts ==
+
+Take the time to explore FlashDevelop's main menu to know more about the application features. There are some (sometimes) hidden gems:
+* '''Escape''': Hide the completion list or method call-tip.
+* '''F1''': When you see "..." in a (yellow) tip, you can press F1 to see a more detailed tip.
+* '''F4''': Go to declaration of element at cursor location.
+* '''Shift+F4''': Jump back after F4 or code generation operations.
+* '''Ctrl+B''': Expand a snippet or show snippets list
+* '''Ctrl+Space''': Contextual completion list - also, press '''Tab''' to expand snippets like 'for', 'while', etc.
+* '''Ctrl+Shift+Space''': Method call-tip (the yellow window with current method's signature)
+* '''Ctrl+Alt+Space''': List all project classes (as after ':' or keywords like "new")
+* '''Ctrl+Shift+1''': [[Features:Interface|Contextual code generation]]
+
+{| class="notebox" cellpadding="5"
+|Learn more about the '''contextual code generator''', see the '''[[Features:Generation|Code Generation tour]]'''
+|}
+
+== Development workflows tutorials ==
+
+Choose your language:
+* [[AS3|ActionScript 3]]
+* [[AS2|ActionScript 2]]
+* [[haxe|Haxe]]
