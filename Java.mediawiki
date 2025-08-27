@@ -22,6 +22,8 @@ Looks for JAVA_HOME environment variable. Path to Java installation, without "\b
 '''3.''' 
 Calls the default Java executable in the PATH environment variable. You should add Java bin directory,<br>ie. "C:\Program Files (x86)\Java\jre6\bin", to your PATH environment variable.
 
+'''4.''' Restart the operating system to ensure the changes take effect.
+
 == Possible errors == 
 	
 '''Error when compiling:'''
@@ -55,4 +57,4 @@ Calls the default Java executable in the PATH environment variable. You should a
 * Fix: Install correct Java and/or point the correct Java to the SDK as specified in the first chapters.
 
 == Source ==
-*https://web.archive.org/web/20210413090039/https://www.flashdevelop.org/wikidocs/index.php?title=Java
+* https://web.archive.org/web/20210413090039/https://www.flashdevelop.org/wikidocs/index.php?title=Java
