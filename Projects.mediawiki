@@ -1,0 +1,31 @@
+== ActionScript 3 projects ==
+
+==== AS3 Flash IDE Project ====
+
+''This project does not create any file,'' it only provides an optimal configuration (ie. code completion) for working with Adobe Flash Professional.
+
+When you work with this kind of project, just press F5 or Ctrl+Enter to test the currently open FLA in Adobe Flash Professional.
+
+See: [[AS3:FlashCS3Workflow|Adobe Flash Professional only workflow tutorial]]
+
+==== AS3 Project / AS3 Project With Preloader ====
+
+A standart, pure AS3 project.
+
+See: [[AS3:FlexAndFlashCS3Workflow|Flex SDK + Adobe Flash Professional workflow tutorial]], [[AS3:FlexWorkflow|Flex SDK only workflow tutorial]]
+
+==== AS3 Empty Project ====
+
+''You know what you are doing.''
+
+== ActionScript 2 projects ==
+
+==== AS2 Flash IDE Project ====
+
+''This project does not create any file,'' it only provides an optimal configuration (ie. code completion) for working with Adobe Flash.
+
+When you work with this kind of project, just press F5 or Ctrl+Enter to test the currently open FLA in Adobe Flash.
+
+==== AS2 Empty Project ====
+
+''You know what you are doing.''
