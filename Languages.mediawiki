@@ -1,0 +1,16 @@
+FlashDevelop supports large variety of languages and syntaxes. 
+
+*[[ActionScript 2]]
+*[[ActionScript 3]]
+*[[JavaScript]]
+*[[Haxe]]
+*[[JSFL]]
+*Loom
+*XML
+*HTML
+*PHP
+*Batch
+*Properties
+*C#
+*C++
+*Python
