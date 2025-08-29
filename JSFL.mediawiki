@@ -1,0 +1,6 @@
+FlashDevelop supports editing of JSFL, but does not yet have code completion support. JSFL files are treated like JS files. 
+You'll get syntax coloring and some token completion. Consider using the [http://www.xjsfl.com/ xJSFL] library to help write JSFL script quicker.
+
+===Alternatives===
+* Adobe Flash CC Pro is a great JSFL editor with excellent code completion
+* [[Haxe]] to compile JSFL scripts from Haxe code (Install [http://projects.stroep.nl/flashdevelop/355%20Haxe%20-%20JSFL%20Project.fdz Haxe JSFL template] if wanted)
