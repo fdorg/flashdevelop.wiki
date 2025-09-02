@@ -1,15 +1,15 @@
 == Installing / Upgrading ==
-==== Prerequisites ====
+=== Prerequisites ===
 
 * '''Flash Player 10.1+ ActiveX runtime''' (required by the browser control) [http://www.adobe.com/support/flashplayer/downloads.html Flash Player Download]
 * '''TortoiseSVN or TortoiseGit''' (required if using the source control) Download: [http://tortoisesvn.net/downloads TortoiseSVN], [https://code.google.com/p/tortoisegit/wiki/Download TortoiseGit]
 * '''Java 1.6+ 32-bit runtime (JRE)''' (required if using the Flex SDK) [http://www.adobe.com/devnet/flex/flex-sdk-download.html Flex SDK Download]
 
-==== Installing ====
+=== Installing ===
 
 Grab the latest release from the [http://www.flashdevelop.org/community/viewforum.php?f=11 Releases] page and follow the installer instructions to install FlashDevelop and selected tools on you computer. After the installation, FlashDevelop automaticly configures the selected tools or you can manually configure the tools as described in the [[Configuration]] page. If you have problems, you can ask for help from the community forums.
 
-==== Detailled Installing ====
+=== Detailled Installing ===
 '''To see Flash content on Windows 11, you need to download :'''
 
 # Adobe Flash player 32 standalone, available at https://web.archive.org/web/20190717185537/https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html (because the other way is not available anymore, because of Adobe 'company policy'):
@@ -50,17 +50,17 @@ Clean install removes all traces of the program and reinstalls it. Here's how to
 
 (*) Check the notes to customizers on the release notes for files that may need special attention.
 
-==== Upgrading ====
+=== Upgrading ===
 
 Upgrading happens just by installing the new version on top of the old version. Previous versions before the FlashDevelop 4.0.0 Beta release needs to be uninstalled fully. If something seems broken, you may need to completely remove old configuration files in your user local application data. See [[Configuration]] page for locating these files.
 
-==== Silent install ====
+=== Silent install ===
 
 You can install FlashDevelop in silent mode without prompts and with default settings with a commandline flag: ''/S''.
 
 == Installer details ==
 
-==== Installation options ====
+=== Installation options ===
 
 * '''Desktop Shortcut''': Adds a FlashDevelop shortcut to the desktop.
 * '''Quick Launch Item''': Adds a FlashDevelop shortcut to the Quick Launch Toolbar.
@@ -79,7 +79,7 @@ You can install FlashDevelop in silent mode without prompts and with default set
 ** '''Standalone/Portable''': Installs a flag file (".local") to the application directory to instruct FlashDevelop use only local setting files.
 ** '''Multi Instance Mode''': Installs a flag file (".multi") to the application directory to run FlashDevelop in multi instance mode. WARNING: Settings across instances do not work properly.
 
-==== Associated file types ====
+=== Associated file types ===
 
 * '''Project Files''' (*.fdp, *.fdproj, *.hxproj, *.lsproj, *.as2proj, *.as3proj)
 * '''Documentation Project Files''' (*.docproj)
