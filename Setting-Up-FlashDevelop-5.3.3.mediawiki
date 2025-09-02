@@ -9,7 +9,7 @@
 
 Grab the latest release from the [http://www.flashdevelop.org/community/viewforum.php?f=11 Releases] page and follow the installer instructions to install FlashDevelop and selected tools on you computer. After the installation, FlashDevelop automaticly configures the selected tools or you can manually configure the tools as described in the [[Configuration]] page. If you have problems, you can ask for help from the community forums.
 
-== Download ==
+=== Download ===
 
 '''To see Flash content on Windows 11, you need to download :'''
 
