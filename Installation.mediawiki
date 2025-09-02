@@ -14,7 +14,7 @@ Grab the latest release from the [http://www.flashdevelop.org/community/viewforu
 
 # [[Adobe Flash Player|Adobe Flash player]] 32 standalone:
 
-*  Windows: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.exe
+* Windows: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.exe
 
 * Macos: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.dmg
 
