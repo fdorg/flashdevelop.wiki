@@ -9,7 +9,8 @@
 
 Grab the latest release from the [http://www.flashdevelop.org/community/viewforum.php?f=11 Releases] page and follow the installer instructions to install FlashDevelop and selected tools on you computer. After the installation, FlashDevelop automaticly configures the selected tools or you can manually configure the tools as described in the [[Configuration]] page. If you have problems, you can ask for help from the community forums.
 
-=== Detailled Installing ===
+== Download ==
+
 '''To see Flash content on Windows 11, you need to download :'''
 
 # Adobe Flash player 32 standalone, available at https://web.archive.org/web/20190717185537/https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html (because the other way is not available anymore, because of Adobe 'company policy'):
@@ -24,6 +25,9 @@ Grab the latest release from the [http://www.flashdevelop.org/community/viewforu
 
 # Download the last version of FlashDevelop (version 5.3.3 on exe): https://github.com/fdorg/flashdevelop/tree/development/Releases
 # Install it. (If error messages, install also the missing softwares)
+
+=== Detailled Installing ===
+
 ## Message 1 (Not resolvable): “You should install Flash Player (ActiveX for IE) before installing FlashDevelop.”
 ## Only supported if you need a flash on a browser on windows 10.
 ## Message 2 (mandatory): “You should install 32-bit [[Java Programming|Java]] Runtime (1.6 or later) before installing FlashDevelop.”
