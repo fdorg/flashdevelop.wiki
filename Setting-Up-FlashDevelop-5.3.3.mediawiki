@@ -5,10 +5,6 @@
 * '''TortoiseSVN or TortoiseGit''' (required if using the source control) Download: [http://tortoisesvn.net/downloads TortoiseSVN], [https://code.google.com/p/tortoisegit/wiki/Download TortoiseGit]
 * '''Java 1.6+ 32-bit runtime (JRE)''' (required if using the Flex SDK) [http://www.adobe.com/devnet/flex/flex-sdk-download.html Flex SDK Download]
 
-=== Installing ===
-
-Grab the latest release from the [http://www.flashdevelop.org/community/viewforum.php?f=11 Releases] page and follow the installer instructions to install FlashDevelop and selected tools on you computer. After the installation, FlashDevelop automaticly configures the selected tools or you can manually configure the tools as described in the [[Configuration]] page. If you have problems, you can ask for help from the community forums.
-
 === Download ===
 
 '''To see Flash content on Windows 11, you need to download :'''
@@ -25,6 +21,11 @@ Grab the latest release from the [http://www.flashdevelop.org/community/viewforu
 
 # Download the last version of FlashDevelop (version 5.3.3 on exe): https://github.com/fdorg/flashdevelop/tree/development/Releases
 # Install it. (If error messages, install also the missing softwares)
+
+
+=== Installing ===
+
+Grab the latest release from the [http://www.flashdevelop.org/community/viewforum.php?f=11 Releases] page and follow the installer instructions to install FlashDevelop and selected tools on you computer. After the installation, FlashDevelop automaticly configures the selected tools or you can manually configure the tools as described in the [[Configuration]] page. If you have problems, you can ask for help from the community forums.
 
 === Detailled Installing ===
 
