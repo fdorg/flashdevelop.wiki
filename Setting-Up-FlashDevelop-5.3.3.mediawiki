@@ -12,7 +12,7 @@ Grab the latest release from the [http://www.flashdevelop.org/community/viewforu
 ==== Detailled Installing ====
 '''To see Flash content on Windows 11, you need to download :'''
 
-# [[https://web.archive.org/web/20190717185537/https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html|Adobe Flash player 32 standalone]] (because the other way is not available anymore, 'company policy'):
+# Adobe Flash player 32 standalone, available at https://web.archive.org/web/20190717185537/https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html (because the other way is not available anymore, because of Adobe 'company policy'):
 
 * Windows: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.exe
 
