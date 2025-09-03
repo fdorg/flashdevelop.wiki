@@ -45,7 +45,7 @@ FlashDevelop 5.3.3 (EN/JP/DE/EU/KR/CN)
 
 * [[Features:Interface|Visual Feature Tour]]
 * [[FlashDevelop 5.3.3 released|FlashDevelop 5.3.3 released]]
-* [[Setting Up FlashDevelop 5.3.3]] : Download, Installing, configure, upgrading, test
+* [[Setting Up FlashDevelop 5.3.3]] : Download, Installing, configuring, upgrading, testing
 * [[Command Line]] : FlashDevelop command line parameters
 * [[Configuration]] : Configuring, tweaking
 * [[Getting Started]] : New with FlashDevelop?
