@@ -9,11 +9,11 @@
 
 '''To see Flash content on Windows 11, you need to download :'''
 
-# Adobe Flash player 32 standalone, available at https://web.archive.org/web/20190717185537/https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html (because the other way is not available anymore, because of Adobe 'company policy'):
+# Adobe Flash player 32 standalone, available [https://web.archive.org/web/20190717185537/https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html here] (because the other way is not available anymore, because of Adobe 'company policy'):
 
-* Windows: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.exe
+* Windows: [https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.exe Download exe]
 
-* Macos: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.dmg
+* Macos: [https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa.dmg Download dmg]
 
 2. A swf (in the bin directory of the project your working on). 
 
