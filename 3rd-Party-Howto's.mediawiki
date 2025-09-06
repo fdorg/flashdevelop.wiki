@@ -1,0 +1,13 @@
+Below is a collection of how-to's that utilize FlashDevelop in other system pipelines or augment the FlashDevelop pipeline itself to add new or modify existing features:<br>
+
+How-to connect Molehill (3D GPU accelerated Flash 11 beta) to FlashDevelop:<br>
+[http://blog.visualjazz.com.au/good-stuff/making-mountains-out-of-a-molehill-how-to/ "Making mountains out of a Molehill: How-to"] by VisualJazz
+
+How-to draw a graphic with Molehill in FlashDevelop:<br>
+[http://lab.polygonal.de/2011/02/27/simple-2d-molehill-example/ "Simple 2D Molehill Example"] by Polygonal
+
+How-to add offline documentation support with Doc? when hitting F1 in AS3 projects:<br>
+[http://airdoc.be/plugin/ "FlashDevelop plugin" (bottom of page)]
+
+How-to add auto-optimizing post-processing via Apparant & Ant:<br>
+[http://www.reallyfancy.com/2011/03/08/ant-apparat-and-flashdevelop-a-total-beginner%E2%80%99s-guide/ Ant, Apparat and FlashDevelop: a total beginner’s guide] by Reallyfancy
