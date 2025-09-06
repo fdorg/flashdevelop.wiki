@@ -206,4 +206,4 @@ Download FD4 compatible here: http://depositfiles.com/files/zdfbkuslk
 |[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5591 lamenace]
 |[http://flashdevelop.org/community/viewtopic.php?f=4&t=6150 forum thread]
 |Plugin to keep tack of project version, Major, minor and build.
-|-
+|}
