@@ -1,0 +1,209 @@
+== FlashDevelop plugins from community users ==
+
+This page contains plugins from users of the community.
+They come with no warranty or guarantee.
+
+Some of the plugins are very useful and add a lot to the functionality and productivity of the main program.
+
+== How to install? ==
+
+The individual plugins can be packaged by their authors in two ways: a .ZIP file containing the DLL, or a FDZ file containing installation for FlashDevelop itself.
+To instal the ZIP, do the following:
+Locate the plugins folder by selection in the program the menu "Tools" -> "User Config Files", then extract the zip file into the "plugins" folder.
+For FDZ it is much simpler, just drag the file to the FlashDevelop window, and it will do the rest.
+
+Then you may need to close and relaunch the program.
+
+== Plugins list ==
+
+== FlashDevelop 4 ==
+
+{| style="color:#000000;background-color:#eeeeee;border-collapse:collapse;border:solid 1px" cellpadding="2" cellspacing="0" border="1"
+|style="background-color:#aaaaaa;"| Name
+|style="background-color:#aaaaaa;"|Author(s)
+|style="background-color:#aaaaaa;"|Discussion
+|style="background-color:#aaaaaa;"|Purpose
+|-
+|style="font-weight:bold;"|Advanced Find And Replace
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=118 IAP]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4043 forum thread]
+|A panel with all the Find / Replace and FindInFiles functionality integrated.
+|-
+|style="font-weight:bold;"|Advanced Telemetry
+|[http://flashdevelop.org/community/memberlist.php?mode=viewprofile&u=3508 rapit]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=10322 forum thread]
+|Allows enable advanced telemetry (inject AT tag tagID #93 into swf file).
+|-
+|style="font-weight:bold;"|ANT Panel
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=610 Canab]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=6105 forum thread]
+| A Gui panel that can adds and show build files to be executed with ant (witch needs to be installed
+|-
+|style="font-weight:bold;"|Auto Hide Menus
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5300 garkin]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=8886 forum thread]
+|Hides menu permanently, and shows it on Alt tap. 
+|-
+|style="font-weight:bold;"|AsDoc Helper
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=7879 m0rkeulv]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=8523 forum thread]
+|Adds shortcuts and completion for faster documentation writing
+|-
+|style="font-weight:bold;"|Auto Version
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=4497 Neverbirth]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6423 forum thread]
+|Project versioning based on [http://autobuildversion.codeplex.com/ Build Version Increment Add-In Visual Studio.]
+|-
+|style="font-weight:bold;"|ColorBox
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=1828 Griz]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=10339 forum thread]
+|Allows display of color-values in a tooltip and editing the value in a wizard dialog.
+|-
+|style="font-weight:bold;"|Compact Max
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5300 garkin]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=9635 forum thread]
+|Save screen space by eliminating the title bar
+|-
+|style="font-weight:bold;"|Config Toggle
+|[http://flashdevelop.org/community/memberlist.php?mode=viewprofile&u=9287 Koshmaar]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=10943 forum thread]
+|Quickly change compile-time Config:: values
+|-
+|style="font-weight:bold;"|Create Gist
+|[http://flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8659 JoeyRobichaud]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=10939 forum thread]
+|Context menu option to create a GitHub gist from an open file or selection. 
+|-
+|style="font-weight:bold;"|Customize ToolBar
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8659 JoeyRobichaud]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=9482 forum thread]
+|Adds the functionality to edit the toolbar buttons
+|-
+|style="font-weight:bold;"|Duplicate
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=699 Jerome]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=2993 forum thread]
+|Allow to duplicate selection with special operation.
+|-
+|style="font-weight:bold;"|Editor Mini Map
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8659 JoeyRobichaud]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=9397 forum thread]
+|Renders a miniature version of entire open file next to scroll bar. 
+|-
+|style="font-weight:bold;"|Export SWC
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2137 Dragonworx]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=2987 forum thread]
+|Exports the project to a SWC with library assets
+|-
+|style="font-weight:bold;"|FindFiles
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6152 CrazySam]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=6797 forum thread]
+|Search for files in a specified directory (as well as Project if desired).
+Exclude one or more directories from the search.
+Filter search results by file extension.
+|-
+|style="font-weight:bold;"|Highlight Selection
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2246 cannyshammy]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=4486 forum thread]
+|Highlight the occurrences of currently selected word in the entire file.
+Download FD4 compatible here: http://depositfiles.com/files/zdfbkuslk
+|-
+|style="font-weight:bold;"|Interface Suggest
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=7879 m0rkeulv]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=9943 forum thread]
+|Auto completion of functions written in an interface, but not implemented yet
+|-
+|style="font-weight:bold;"|Interfaciator (Extract interface)
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=1828 Griz]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=7880 forum thread]
+|An easy way to create an interface from an existing class
+|-
+|style="font-weight:bold;"|Library Depot
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5591 lamenace]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=7737 forum thread]
+|Help you copy libraries into the project.
+|-
+|style="font-weight:bold;"|Line Counter
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6589 Finglor]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=9459 forum thread]
+|Computes line count statistics for a project.
+|-
+|style="font-weight:bold;"|MSVS Style comments
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5300 garkin]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=7807 forum thread]
+|Add shortcuts to handle MSVS style for comments.
+|-
+|style="font-weight:bold;"|Navigation Bar
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8659 JoeyRobichaud]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=9376 forum thread]
+|Adds a bar that provides dropdowns for classes, members, and optionally imports.  
+|-
+|style="font-weight:bold;"|Num To Color
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8616 wanghehacker]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=9971 forum thread]
+|A plugin to show the color of a written hex number
+|-
+|style="font-weight:bold;"|NME Target (FD < 4.0.4)
+|[http://flashdevelop.org/community/memberlist.php?mode=viewprofile&u=221 xMCNUGGETx]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=9309 forum thread]
+|Adds a dropdown to the project window or main toolbar to allow switching NME Targets
+|-
+|style="font-weight:bold;"|Open The Doc & Toc Gen
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=1701 ordinaryj]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=2318 forum thread]
+|Show a documentation panel in FlashDevelop. Also support context help and custom docs.
+|-
+|style="font-weight:bold;"|Perforce
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6152 CrazySam]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=6932 forum thread]
+|Adds menu items to the project panel to use the Perforce Client
+|-
+|style="font-weight:bold;"|Previous Edit
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8616 wanghehacker]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=9892 forum thread]
+|Jump to the previous edit location
+|-
+|style="font-weight:bold;"|QuickNavigate
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=610 Canab]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=5961 forum thread]
+|Fast navigating of code and opening resources
+|-
+|style="font-weight:bold;"|Quick Launch
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8659 JoeyRobichaud]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=9443 forum thread]
+|Shows a text box in the corner of the application to open resources or menu items or everything very fast.
+|-
+|style="font-weight:bold;"|Quick Generator
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6287 Alan]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=7142 forum thread]
+|A plugin to automate many tasks in FlashDevelop editing.
+|-
+|style="font-weight:bold;"|Team Foundation Server
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6194 cfi]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=7765 forum thread]
+|Integrates with Microsoft's TFS version control.
+|-
+|style="font-weight:bold;"|TheMiner (profilers)
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6439 jpauclair]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=9771&p=44892 forum thread]
+|The Miner let you dig deep into your application performances issues.
+|-
+|style="font-weight:bold;"|Trace (DQ)
+|[http://www.flashdevelop.org/community/profile.php?mode=viewprofile&u=699 Jerome]
+|[http://www.flashdevelop.org/community/viewtopic.php?t=1128 forum thread]
+|More easily create trace statements for variables, or objects.
+|-
+|style="font-weight:bold;"|Trace Util
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5591 lamenace]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6290 forum thread]
+|Helps comment/uncomment/clear trace/debug code from your files.
+|-
+|style="font-weight:bold;"|Track Open File
+|[http://flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8659 JoeyRobichaud]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=10820 forum thread]
+|Keeps the Project Manager tree synced with the selected open file.
+|-
+|style="font-weight:bold;"|Version Number
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5591 lamenace]
+|[http://flashdevelop.org/community/viewtopic.php?f=4&t=6150 forum thread]
+|Plugin to keep tack of project version, Major, minor and build.
+|-
