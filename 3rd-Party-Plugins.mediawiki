@@ -1,0 +1,289 @@
+'''This page is for plug-ins that work with the prior version: FlashDevelop 3.<br>
+[http://www.flashdevelop.org/wikidocs/index.php?title=3rd_Party_Plugins_FD4 Click here for FlashDevelop 4 plug-ins]'''
+
+
+Below are plug-ins that have been created by the Flash Develop community.  
+They come with no warranty or guarantee.  
+Use at your own risk.
+
+These plugins adds functionality and enhancements to FlashDevelop program, some of them can be very useful.
+These plugins are not supported by the main program authors, but you can contact each plugin author in it's respective thread or send him a PM.
+Some of the download links may be outdated, you can find the latest download link at the forum thread associated with the plugin.
+
+'''The download links may be outdated, it is recommended to browse the forum thread of your desired plugin'''
+
+== FlashDevelop 3 ==
+
+{| style="color:#000000;background-color:#eeeeee;" cellpadding="1" cellspacing="0" border="1"
+|style="background-color:#aaaaaa;"| Name
+|style="background-color:#aaaaaa;"|Author(s)
+|style="background-color:#aaaaaa;"|Download
+|style="background-color:#aaaaaa;"|Discussion
+|style="background-color:#aaaaaa;"|Purpose
+|-
+|style="font-weight:bold;"|Abstract implement(TheImplementor) 
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=526 Recoman]
+|[http://oege.ie.hva.nl/~krams01/plugins/dll/TheImplementor.dll http://oege.ie.hva.nl/]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=933 forum thread]
+|Implements abstract methods in actionscript.
+|-
+|style="font-weight:bold;"|Advanced Find And Replace
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=8 IAP]
+|[http://code.google.com/p/findandreplaceex/downloads/detail?name=FindReplaceEx.zip&can=1&q= googlecode.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4043 Forum thread]
+|Find And Replace panel with real time options and selective replace.
+|-
+|style="font-weight:bold;"|AIR Application Properties
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=4687 Sam.A]
+|[http://code.google.com/p/airpropertiesplugin/downloads/list code.googlecode.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5281 Forum thread]
+|Form-based means of editing the application descriptor file for AIR projects
+|-
+|style="font-weight:bold;"|Ant Panel Integration
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=610 Canab]
+|[http://fd-ant-plugin.googlecode.com/files/AntPlugin-r9.zip http://googlecode.com/]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6105 forum thread]
+|Adds a panel to integrate ANT commands for files and build order
+|-
+|style="font-weight:bold;"|Apache Ant
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5366 st0nerhat]
+|[http://www.filamentgames.com/project_files/flashdevelop/ant/Ant_Plugin_Beta2.fdz www.filamentgames.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5977 forum thread]
+|Integrates Apache ant commands with FlashDevelop
+|-
+|style="font-weight:bold;"|Asproject 2 docproject
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=928 zuhtu]
+|[http://flasherdn.googlepages.com/as2doc.zip flasherdn.googlepages.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=3707 forum thread]
+|Makes complete documentation from javadocs in ASproject
+|-
+|style="font-weight:bold;"|AutoBuildPlugin and PanelFlashViewer
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=4787 Canab]
+|[http://flashdevelopjp.googlecode.com/files/AutoBuildPlugin_1.0.3.0.zip AutoBuild]
+[http://flashdevelopjp.googlecode.com/files/PanelFlashViewer_1.0.1.0.zip FlashViewer]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6832 forum thread]
+|Automatically build and display the flash in each save.
+|-
+|style="font-weight:bold;"|AutoFormat
+|[http://www.flashdevelop.org/community/profile.php?mode=viewprofile&u=2997 jjeziorski]
+|[http://www.filefactory.com/file/ad1955/n/AutoFormat_dll filefactory.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=3726 forum thread]
+|Automatically indents a class.
+|-
+|style="font-weight:bold;"|Auto Version
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=4497 Neverbirth]
+|[http://code.google.com/p/autoversion/ code.google.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6423 forum thread]
+|Keep track of your product version and build in a different way then version
+|-
+|style="font-weight:bold;"|Azoth Extension
+|[http://flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2 Mika]
+|[http://www.flashdevelop.org/downloads/documents/AzothExtension-1.04c.fdz FlashDevelop]
+|[http://flashdevelop.org/community/viewtopic.php?f=20&t=7335 forum thread]
+|Fast memory access by integrating Azoth tool with FD3 adding a project template and post build command. See [http://www.buraks.com/azoth/ Azoth] for more information.
+|-
+|style="font-weight:bold;"|Code Reformatter
+|[http://www.flashdevelop.org/community/profile.php?mode=viewprofile&u=1287 Alessandro]
+|[http://code.google.com/p/fdplugins/downloads/detail?name=CodeReformatter_20070823.zip&can=1&q= code.google.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?t=1916 forum thread]
+|Reformats an ActionScript 2 class. Can be customized.
+|-
+|style="font-weight:bold;"|Color Highlighter
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=3295 gopig]
+|[http://mm-v-mm.com/static/fdplugin/HighLighter.dll http://mm-v-mm.com/]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4005 forum thread]
+|Highlight all occurrences of the word under the cursor.
+|-
+|style="font-weight:bold;"|Duplicate
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=699 Jerome]
+|[http://flashdevelop.org/downloads/documents/Duplicate-0.3_Plugin.fdz FlashDevelop.org]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=2993 forum thread]
+|Allows you to make lists or switch between related keywords
+|-
+|style="font-weight:bold;"|Export Project 
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=1302 elyon]
+|[http://www.eclecticdesignstudio.com/code/flashdevelop/ExportProject.fdz www.eclecticdesignstudio.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4641 forum thread]
+|Create documentation, merge global classes, apply file filters, compress to an archive, and more.
+|-
+|style="font-weight:bold;"|Export SWC
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2137 dragonworx]
+|[http://sourceforge.net/projects/exportswc/ sourceforge.net]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=2987 forum thread]
+|Allows a SWC to be exported from FlashDevelop.
+|-
+|style="font-weight:bold;"|Export UML
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=1179 Reistlein]
+|[http://www.mediafire.com/upload_complete.php?id=ndhtysm3mp4 www.mediafire.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=2105 forum thread]
+|Creates a netBeans UML project. 
+|-
+|style="font-weight:bold;"| FDjpPlugin
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=4787 marsumos]
+|[http://flashdevelopjp.googlecode.com/files/FDjpPlugin_1.0.0.13.zip flashdevelopjp.googlecode.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6818 forum thread]
+|Little plugin from Japanese Users. Few additions to keyboard shortcuts.
+|-
+|style="font-weight:bold;"| FD Flex Formatter
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=4603 fmotagarcia]
+|[http://www.kemelyon.com/flashdevelop/FDFlexFormatter.zip kemelyon.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5208 forum thread]
+|MXML and AS3 coder formatter; a port of "FlexFormatter", an Eclipse plugin by Ernest Pasour.
+|-
+|style="font-weight:bold;"|FlashdevelopPMD
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=4603 fmotagarcia]
+|[http://www.kemelyon.com/flashdevelop/flashdevelopPMD.zip www.kemelyon.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5403 forum thread]
+|Integrates flexPMD into Flashdevelop 3 
+|-
+|style="font-weight:bold;"| FlexDbg (Outdated)
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=3861 rnelson]
+|[http://gforge.opensource-sw.net/projects/flexdbg gforge.opensource-sw.net]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4660 forum thread]
+|Debugger, forked from fdbplugin project. (Up to date version is in the SVN)
+|-
+|style="font-weight:bold;"| Flex Design View (Maybe outdated)
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=2934 maximus3D] (Design View)
+[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=221 xMCNUGGETx] (FD Wrapper)
+|[http://www.xmcnuggetx.com/flashdevelop/FlexDesignView-alpha.zip xmcnuggetx.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=3727 forum thread]
+|Editor for mxml files in an integrated design view like Flex Builder
+|-
+|style="font-weight:bold;"| Flixel Template
+|n/a
+|[https://github.com/Deviantg33k/Flixel-2.50-FlashDevelop-Template github.com]
+|[http://flixel.org/forums/index.php?topic=3720.0 flixel forum]
+|Project template for using Flixel 2.5 with FD3
+|-
+|style="font-weight:bold;"| Getter & Setter (TheInterfacor) 
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=526 Recoman]
+|[http://oege.ie.hva.nl/~krams01/plugins/dll/TheInterfacor.dll http://oege.ie.hva.nl/]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=933 forum thread]
+|Make Getters and Setters to several properties at a time
+|-
+|style="font-weight:bold;"|Help Panel (outdated)
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=34 zeus]
+|[http://www.zeuslabs.us/download/HelpPanel1-4b.zip www.zeuslabs.us]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=111 forum thread]
+|Help panel and context help for flash.  Considered Beta.
+|-
+|style="font-weight:bold;"|Highlight Selected 
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2246 cannyshammy]
+|[http://gonegothic.com/files/flashdevelop/HighlightSelection/HighlightSelection.dll gonegothic.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4486 forum thread]
+|Highlight all occurrences matching the selected text in the document
+|-
+|style="font-weight:bold;"|Improved Quick Navigate 
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6152 CrazySam]
+|[http://www.sambatista.com/wp-content/uploads/FlashDevelop/QuickNavigate/QuickNavigate_Improved.zip www.sambatista.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5961 forum thread]
+|Improved version of QuickNav. Easily navigate in your code.
+|-
+|style="font-weight:bold;"|Insert File
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2349 wvxvw]
+|[http://e4xu.googlecode.com/files/InsertFile.dll googlepages.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6430 forum thread]
+|Insert a file easily into a document. 
+|-
+|style="font-weight:bold;"|Interfaciator
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=1828 Griz]
+|[http://code.google.com/p/flashtastic-fd-plugins/downloads/detail?name=fd3_interfaciator_0_1_1.fdz&can=2&q= googlepages.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=7880 forum thread]
+|Extract methods from a class into an interface easily using a wizard.
+|-
+|style="font-weight:bold;"| MultiGenerator (of getter setter) 
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=3180 Kulkoff]
+|[http://multigenerator.googlecode.com/files/MultiGenerator043.zip googlecode.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6254 forum thread]
+|Make Getters and Setters to several properties at a time
+|-
+|style="font-weight:bold;"|Open The Doc Panel and Help Content
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=1701 ordinaryj]
+|[http://code.google.com/p/asrelevant/downloads/list code.google.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=2318 forum thread]
+|Context help and documentation for Flash and Actionscript 2, 3.
+|-
+|style="font-weight:bold;"|Perforce (outdated)
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=841 RoyK]
+|[http://www.poisontaffy.com/files/p4fd3/p4fd3.zip poisontaffy.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=2120 forum thread]
+|Provides basic interface with Perforce version control.  Considered Alpha.
+|-
+|style="font-weight:bold;"|Quick Open File
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=3295 gopig]
+|[http://mm-v-mm.com/static/fdplugin/QuickOpenFile.dll http://mm-v-mm.com/]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4005 forum thread]
+|A quick way to open a file using '''ctrl-r'''
+|-
+|style="font-weight:bold;"|Quick Navigate 
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=2934 Canab]
+|[http://fd-quick-navigate-plugin.googlecode.com/files/QuickNavigate-r4.zip dl.dropbox.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5961 forum thread]
+|Easily navigate in your code with this plugin (*integrated with FD*)
+|-
+|style="font-weight:bold;"|Quick Generator 
+|[http://www.flashdevelop.org/community/profile.php?mode=viewprofile&u=6287 Canab]
+|[http://www.mediafire.com/?hxu11ihl343lckb www.mediafire.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=7142 forum thread]
+|Advanced generator and abbreviation and snippets plugin
+|-
+|style="font-weight:bold;"|Regular Expression Panel
+|[http://www.flashdevelop.org/community/profile.php?mode=viewprofile&u=1287 Alessandro]
+|[http://code.google.com/p/fdplugins/wiki/RegularExpressionPanel Regular Expression Panel]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=1928 forum thread]
+|A panel to aid building complex regular expressions.
+|- 
+|style="font-weight:bold;"|SamHaxe
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2349 wvxvw]
+|[http://code.google.com/p/e4xu/downloads/detail?name=SamHaXePanel.dll&can=2&q= code.google.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6627 forum thread]
+|Manage assets to compile into a SWF using SamHaxe Open Source SWF constructor.
+|- 
+|style="font-weight:bold;"|Selection Utils
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=3180 Kulkoff]
+|[http://www.mentalfabrications.com/storage/SelectionUtils.zip mentalfabrications.com (mirror)]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5536 forum thread]
+|Allow moving and duplicating blocks of code
+|- 
+|style="font-weight:bold;"|Simple Perforce
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=6152 CrazySam]
+|[http://www.sambatista.com/wp-content/uploads/FlashDevelop/Perforce/PerforcePlugin.zip sambatista.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6932 forum thread]
+|Adds right-click menu options to files which call the [http://www.perforce.com/perforce/products/p4.html Perforce command line tool].
+|- 
+|style="font-weight:bold;"|Slimtimer
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=233 ricick]
+|[http://www.lookmumimontheinternet.com/download/slimtimer.zip lookmumimontheinternet.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=5175 forum thread]
+|Tracks hours worked on a project and submits them to [http://www.slimtimer.com/ slimtimer.com].
+|- 
+|style="font-weight:bold;"|Source Code Statistics
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=3493 Georgem85]
+|[http://gameroad.com.ar/flashdevelop/scs/sourcecodestatistics_1.0beta.rar gameroad.com.ar]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=4167 forum thread]
+|Statistics about the currently open document and the accompanying project’s source code.
+|-
+|style="font-weight:bold;"|Trace (DQ)
+|[http://www.flashdevelop.org/community/profile.php?mode=viewprofile&u=699 Jerome]
+|[http://flashdevelop.org/downloads/documents/Trace-0.2_Plugin.fdz double-quotes.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?t=1128 forum thread]
+|More easily create trace statements for variables, or objects.
+|-
+|style="font-weight:bold;"|Trace Utils
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5591 lamenace]
+|[http://www.agenceinteractive.com/fd/TraceUtil.zip agenceinteractive.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6290 forum thread]
+|Comment, uncomment and delete traces
+|-
+|style="font-weight:bold;"|Version
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=5591 lamenace]
+|[http://www.agenceinteractive.com/fd/Version.zip agenceinteractive.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=6150 forum thread]
+|Keep track of your product version and build
+|-
+|style="font-weight:bold;"|Visual Flash Develop
+|[http://www.flashdevelop.org/community/memberlist.php?mode=viewprofile&u=2807 luiscubal]
+|[http://luiscubal.googlepages.com/VisualFlashDevelop-version0.3.dll luiscubal.googlepages.com]
+|[http://www.flashdevelop.org/community/viewtopic.php?f=4&t=3467 forum thread]
+|Create a basic actionscript structure of a movieclip, with all rendering and events.
+|}
