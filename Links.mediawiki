@@ -1,0 +1,31 @@
+==== Haxe download ====
+
+http://haxe.org/download
+
+==== Flash Player download ====
+
+http://www.adobe.com/support/flashplayer/downloads.html
+
+==== AIR SDK download ====
+
+http://helpx.adobe.com/air/kb/archived-air-sdk-version.html
+
+==== Flex SDK download ====
+
+http://sourceforge.net/adobe/flexsdk/wiki/Downloads/
+
+==== TortoiseSVN download ====
+
+http://tortoisesvn.net/downloads
+
+==== TortoiseGit download ====
+
+https://code.google.com/p/tortoisegit/wiki/Download
+
+==== Microsoft.NET 2.0 download ====
+
+http://www.microsoft.com/downloads/details.aspx?familyid=79BC3B77-E02C-4AD3-AACF-A7633F706BA5
+
+==== Java runtime download ====
+
+http://www.java.com/en/download/index.jsp
