@@ -43,7 +43,7 @@ Grab the latest release from the [http://www.flashdevelop.org/community/viewforu
 # Download the Debug Player:
 ## Windows (EXE): https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.exe
 ## Macos (DMG): https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.dmg
-#Put the downloaded debug payer into Flex SDK folder location. (ie C:\Flex\ flashplayer_32_sa_debug.exe)
+#Put the downloaded debug Player into Flex SDK folder location. (ie C:\Flex\ flashplayer_32_sa_debug.exe)
 # Configure FlashDevelop (1st part) :
 ## Go into FlashDevelop > Tools > ProgramSettings > Left menu > AS3 Context > Language in bold vertical > Installed Flex SDKs > C: \Flex\
 # Configure FlashDevelop (2nd part):
