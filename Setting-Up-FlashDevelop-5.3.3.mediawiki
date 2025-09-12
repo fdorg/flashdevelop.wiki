@@ -41,22 +41,21 @@ Grab the latest release from the [http://www.flashdevelop.org/community/viewforu
 ## I need “Apache Flex – SDK installer for Applications Developer” to find and install. https://flex.apache.org/installer.html
 ## Message 5: “Unable to validate the downloaded version of adobe AIR. Please install the latest version of adobe AIR from http://www.adobe.com/go/getair, then retry installing this application.” I need Adobe Air Runtimes for windows. https://airsdk.harman.com
 
-5. Download the Debug Player:
+## Download the Debug Player:
 
-#Windows (EXE): https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.exe
+* Windows (EXE): https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.exe
+* Macos (DMG): https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.dmg
 
-#Macos (DMG): https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.dmg
+*Put the downloaded debug payer into Flex SDK folder location. (ie C:\Flex\ flashplayer_32_sa_debug.exe)
 
-Put the downloaded debug payer into Flex SDK folder location. (ie C:\Flex\ flashplayer_32_sa_debug.exe)
+* Configure FlashDevelop (1st part) :
+* Go into FlashDevelop > Tools > ProgramSettings > Left menu > AS3 Context > Language in bold vertical > Installed Flex SDKs > C: \Flex\
 
-Configure FlashDevelop (1st part) :
-Go into FlashDevelop > Tools > ProgramSettings > Left menu > AS3 Context > Language in bold vertical > Installed Flex SDKs > C: \Flex\
-
-Configure FlashDevelop (2nd part):
-After, into FlashViewer > Misc > External player Path > add C:\Flex\flashplayer_32_sa_debug.exe
-Click Test Project (F5)  !
-You should see the result in an external window ‘The Flash Player 32’.
-Or Check local for someone without FlashDevelop : Go to “Flash Player 32 standalone”, open “3DgameEngine.swf”(or whatever the project name is).
+* Configure FlashDevelop (2nd part):
+* After, into FlashViewer > Misc > External player Path > add C:\Flex\flashplayer_32_sa_debug.exe
+* Click Test Project (F5)  !
+* You should see the result in an external window ‘The Flash Player 32’.
+* Or Check local for someone without FlashDevelop : Go to “Flash Player 32 standalone”, open “3DgameEngine.swf”(or whatever the project name is).
 
 
 # Play !
