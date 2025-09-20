@@ -1,0 +1,74 @@
+== Features Tour ==
+[[Features:Interface|Interface]]
+| [[Features:Completion|Code completion]]
+| [[Features:Generation|Code generation]]
+| [[Features:Exploration|SWF/SWC exploration]]
+| [[Features:Documentation|Code documentation]]
+
+== Interface ==
+=== Overview ===
+{| 
+| [http://flashdevelop.org/wikidocs/images/tour/0a-interface.png http://flashdevelop.org/wikidocs/images/tour/mini/0a-interface.gif]
+|valign=top|
+* FlashDevelop has a nice docking interface that you can reorganize as you like.
+* Get the latest product information and updates from the Start Page.
+* Manage your project using the Project panel: create classes from templates, embed assets.
+|}
+
+
+=== AS2, AS3 and Haxe languages support ===
+{|
+| http://flashdevelop.org/wikidocs/images/tour/mini/0b-new-projects.gif
+|valign=top|
+* FlashDevelop has built-in support for many workflows.
+* Adobe Flash Professional, Flex SDK, AIR SDK, Mtasc/Haxe+Swfmill are seamlessly integrated.
+* Many project templates are included and you can easily customize or create new templates.
+|}
+
+
+=== Navigate in your code ===
+{|
+| http://flashdevelop.org/wikidocs/images/tour/mini/0c-class-outline.gif
+|valign=top|
+* The Outline panel gives you an overview of your code.
+* Click in the tree to jump in the code or open imported classes.
+* Note that anywhere in your code you can also '''press F4''' to jump to the declaration of the element at cursor position. To jump back, '''press Shift+F4''' (also works after using a code generator).
+|}
+
+
+=== Keep track of your project state ===
+{|
+| http://flashdevelop.org/wikidocs/images/tour/mini/0d-tasks-panel.gif
+|valign=top|
+* The Tasks panel help you track your project state: see what you have TODO or the BUGs to fix.
+* If these are not enough, add your custom keywords.
+|}
+
+
+=== Compilers integration ===
+{|
+| http://flashdevelop.org/wikidocs/images/tour/mini/0e-compilers-integration.gif
+|valign=top|
+* See compiler errors in the Results panel - double-click on errors to jump to the reported error location.
+* This panel captures Adobe Flash Professional, Flex SDK, Mtasc and haXe compilers - in fact it can capture any tool executed by FlashDevelop if the error output format is recognized.
+|}
+
+
+=== Text encoding ===
+{|
+| http://flashdevelop.org/wikidocs/images/tour/mini/0f-text-encodings.gif
+|valign=top|
+* Easily transform or convert your documents text encoding.
+|}
+
+
+=== Text operations ===
+{|
+| http://flashdevelop.org/wikidocs/images/tour/mini/0g-text-operations.gif
+|valign=top|
+* Comment/uncomment, transpose/duplicate lines, change casing,...
+|}
+
+
+=== More? ===
+See [[Features:Completion|Code completion]]
