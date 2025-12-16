@@ -8,6 +8,9 @@ You can download FlashDevelop Bridge from these locations (more will follow):
 
 Here is a forum thread with more info and talk about the Bridge: http://www.flashdevelop.org/community/viewtopic.php?f=9&t=7621
 
+*This project is not a port of FlashDevelop to Mac or Linux.
+*This project's goal is to improve FlashDevelop behavior when ran virtualized in a Mac or Linux host.
+
 FlashDevelop Mac/Linux integration: the Bridge project https://web.archive.org/web/20210414074825/https://flashdevelop.org/community/viewtopic.php?f=9&t=7621
 
 == Using with Wine or CrossOver ==
