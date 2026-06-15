@@ -2,6 +2,10 @@
 
 Java is required for AS3 compilation with Flex SDK, AIR SDK or Apache Flex SDK and some other AS3 related tools. Also JavaScript compilation with closure compiler requires Java as does some other misc. tools in FlashDevelop depending on your target platform, as for example ANT.
 
+== Warning ==
+
+FlashDevelop 5.3.3 works with Java 1.6+ 32-bit runtime (JRE) but not with latest versions of Java. (version 8 in 2026)
+
 == Installing ==
 	
 You need to install 32-bit Java 1.6+ and add Java path to your PATH environment variable, JAVA_HOME environment variable or to bin/jvm.config or build.properties file in the SDK. Generally speaking the new AIR SDK with ASC 2.0 should work with any 32-bit Java and Flex SDK (Apache too) requires 1.6+ 32-bit Java with few errors that may need a workaround.
