@@ -6,6 +6,8 @@ Java is required for AS3 compilation with Flex SDK, AIR SDK or Apache Flex SDK a
 
  You should install 32-bit Java Runtime (1.6 or later) before installing FlashDevelop.
 
+The Java Development Kit (26.0.1) doesn't resolve the issue.
+
 FlashDevelop 5.3.3 works with Java 1.6+ 32-bit runtime (JRE) but not with latest versions of Java. (version 8 in 2026)
 
 == Installing ==
