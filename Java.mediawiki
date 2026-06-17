@@ -10,6 +10,8 @@ The Java Development Kit (26.0.1) doesn't resolve the issue.
 
 FlashDevelop 5.3.3 works with Java 1.6+ 32-bit runtime (JRE) but not with latest versions of Java. (version 8 in 2026)
 
+Using old versions of Java is insecure according to Java Corporation.
+
 == Installing ==
 	
 You need to install 32-bit Java 1.6+ and add Java path to your PATH environment variable, JAVA_HOME environment variable or to bin/jvm.config or build.properties file in the SDK. Generally speaking the new AIR SDK with ASC 2.0 should work with any 32-bit Java and Flex SDK (Apache too) requires 1.6+ 32-bit Java with few errors that may need a workaround.
